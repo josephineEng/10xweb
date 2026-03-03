@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>10X Web Development Course</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        line-height: 1.7;
+        background: linear-gradient(180deg, #f8fafc, #eef2ff);
+        color: #0f172a;
+      }
+
+      header {
+        min-height: 90vh;
+        background: linear-gradient(135deg, #0f172a, #1e293b);
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 3rem 1.5rem;
+      }
+
+      .hero {
+        max-width: 1100px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2.5rem;
+        align-items: center;
+      }
+
+      .hero h1 {
+        font-size: 3rem;
+        line-height: 1.2;
+      }
+      .hero p {
+        margin-top: 1rem;
+        opacity: 0.9;
+      }
+
+      .hero img {
+        width: 100%;
+        border-radius: 20px;
+        box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+      }
+
+      nav {
+        background: rgba(15, 23, 42, 0.9);
+        backdrop-filter: blur(10px);
+        display: flex;
+        justify-content: center;
+        gap: 2rem;
+        padding: 1rem;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+      }
+
+      nav a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      nav a:hover {
+        opacity: 0.8;
+      }
+
+      section {
+        padding: 5rem 1.5rem;
+        max-width: 1100px;
+        margin: auto;
+      }
+
+      h2 {
+        font-size: 2.2rem;
+        margin-bottom: 1.5rem;
+      }
+
+      .card {
+        background: #fff;
+        padding: 2rem;
+        border-radius: 20px;
+        box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+        margin-bottom: 2rem;
+      }
+
+      .card img {
+        width: 100%;
+        border-radius: 12px;
+        margin-bottom: 1rem;
+      }
+
+      ul {
+        margin-left: 1.2rem;
+      }
+
+      .week-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+      }
+
+      .badge {
+        background: #6366f1;
+        color: #fff;
+        padding: 0.3rem 0.8rem;
+        border-radius: 999px;
+        font-size: 0.75rem;
+        margin-left: 0.5rem;
+      }
+
+      footer {
+        text-align: center;
+        padding: 3rem 1rem;
+        background: #0f172a;
+        color: #fff;
+      }
+
+      @media (max-width: 768px) {
+        .hero h1 {
+          font-size: 2.3rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#curriculum">Curriculum</a>
+      <a href="#projects">Projects</a>
+      <a href="info.html">Resources</a>
+    </nav>
+    <header>
+      <div class="hero">
+        <div>
+          <h1>10X Your Web Development Skills</h1>
+          <p>
+            Learn HTML, CSS, Git, Bootstrap, UI/UX, and WordPress by building
+            real-world projects from day one.
+          </p>
+        </div>
+        <img
+          src="https://images.unsplash.com/photo-1518770660439-4636190af475"
+          alt="Web Development Workspace"
+        />
+      </div>
+    </header>
+
+    <section id="about">
+      <div class="card">
+        <h2>Course Philosophy</h2>
+        <p>
+          This course is designed for beginners who want
+          <strong>real skills, not just theory</strong>. Every concept is taught
+          through hands-on projects that mirror real developer workflows.
+        </p>
+        <ul>
+          <li>Build-first learning</li>
+          <li>Industry tools & workflows</li>
+          <li>Portfolio-ready projects</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="curriculum">
+      <h2>Curriculum Overview</h2>
+      <div class="week-grid">
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+            alt="HTML and CSS"
+          />
+          <h3>Month 1: Foundations</h3>
+          <ul>
+            <li>How the web works</li>
+            <li>HTML structure & semantics</li>
+            <li>Git & GitHub basics</li>
+            <li>CSS & Flexbox</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1559028012-481c04fa702d"
+            alt="Responsive Design"
+          />
+          <h3>Month 2: Real Projects</h3>
+          <ul>
+            <li>Business website project</li>
+            <li>Responsive layouts</li>
+            <li>CSS Grid & animations</li>
+            <li>Deployment & hosting</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1581091870627-3c1a3b1b1b1b"
+            alt="Design and Tools"
+          />
+          <h3>Month 3: Professional Tools</h3>
+          <ul>
+            <li>Bootstrap framework</li>
+            <li>Portfolio website</li>
+            <li>Figma & UI/UX design</li>
+            <li>WordPress development</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Capstone Projects</h2>
+
+      <div class="card">
+        <h3>Business Website <span class="badge">HTML & CSS</span></h3>
+        <p>
+          A fully responsive business website deployed live using GitHub Pages.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Developer Portfolio <span class="badge">Bootstrap</span></h3>
+        <p>
+          A modern portfolio website showcasing skills, projects, and design
+          sense.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>WordPress Website</h3>
+        <p>
+          A client-ready CMS website built using WordPress themes and plugins.
+        </p>
+      </div>
+    </section>
+
+    <section id="resources">
+      <div class="card">
+        <h2>Student Resources</h2>
+        <ul>
+          <li>VS Code & extensions</li>
+          <li>GitHub repositories</li>
+          <li>Live project demos</li>
+          <li>Figma design templates</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 10X Web Development Course</p>
+    </footer>
+  </body>
+</html>
